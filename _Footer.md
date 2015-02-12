@@ -1,1 +1,1 @@
-[Pull Requests](../pulls)
+[Issues](../issues) • [Pull Requests](../pulls)
