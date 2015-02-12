@@ -1,1 +1,1 @@
-[Wiki](wiki) • [Issues](../issues) • [Pull Requests](../pulls)
+[Wiki](.) • [Issues](../issues) • [Pull Requests](../pulls)
