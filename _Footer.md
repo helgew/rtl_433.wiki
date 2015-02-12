@@ -1,1 +1,1 @@
-[Wiki](.) • [Issues](../issues) • [Pull Requests](../pulls)
+[Wiki](.) • [Issues](../issues) • [Pull Requests](../pulls) • [Google Group](https://groups.google.com/forum/#!forum/rtl_433)
